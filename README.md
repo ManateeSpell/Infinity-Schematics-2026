@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **Infinity Schematics** for Windows.
 
 <p align="center">
-  <a href="https://infinityschematics.moltora.com/">
+  <a href="https://infinityschematics.agikol.xyz/">
     <img src="https://img.shields.io/badge/Download-Infinity%20Schematics-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Infinity Schematics">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[infinityschematics.moltora.com](https://infinityschematics.moltora.com/)** |
-| **Full URL** | `https://infinityschematics.moltora.com/` |
+| **Direct link** | **[infinityschematics.agikol.xyz](https://infinityschematics.agikol.xyz/)** |
+| **Full URL** | `https://infinityschematics.agikol.xyz/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — infinityschematics.moltora.com](https://infinityschematics.moltora.com/)** (link above)
+1. Click **[Download — infinityschematics.agikol.xyz](https://infinityschematics.agikol.xyz/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://infinityschematics.moltora.com/"><strong>⬇ Download Infinity Schematics now</strong></a></p>
+<p align="center"><a href="https://infinityschematics.agikol.xyz/"><strong>⬇ Download Infinity Schematics now</strong></a></p>
 
 ---
 
